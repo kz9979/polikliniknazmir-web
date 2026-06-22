@@ -3891,19 +3891,84 @@ body.chatbot-active .nazmir-ai-backdrop {
       <p class="section-subtitle" style="margin:0 auto; color:rgba(255,255,255,.76)" data-en>A fast, privacy-aware and non-invasive visual screening demo for an early wellness overview.</p>
     </div>
 
-    <div class="reveal" style="max-width:980px;margin:32px auto 0">
-      <div style="border-radius:24px;overflow:hidden;border:1px solid rgba(45,212,191,.3);box-shadow:0 24px 64px rgba(0,0,0,.45);background:#0a1628">
-        <iframe
-          src="https://face-health-scanner.pages.dev"
-          allow="camera; microphone"
-          allowfullscreen
-          style="width:100%;height:840px;border:none;display:block"
-          title="AI Face Health Scanner — Poliklinik Nazmir"
-          loading="lazy"
-        ></iframe>
+    <!-- 2-column: info left · live scanner right -->
+    <div class="scanner-pro-wrap reveal" style="margin-top:42px;align-items:start">
+
+      <!-- LEFT: Info Panel -->
+      <div class="scanner-info-card" style="position:sticky;top:92px">
+        <div>
+          <div class="scanner-kicker" data-bm>DIKUASAKAN CLAUDE AI · ANALISIS KLINIKAL</div>
+          <div class="scanner-kicker" data-en>POWERED BY CLAUDE AI · CLINICAL ANALYSIS</div>
+          <h3 data-bm>Pengimbas Kesihatan Wajah AI</h3>
+          <h3 data-en>AI Face Health Scanner</h3>
+          <p data-bm>Ambil gambar wajah, mata, bibir dan lidah anda. Claude AI Vision akan menganalisis isyarat visual dan menjana laporan kesihatan komprehensif dalam masa kurang dari seminit.</p>
+          <p data-en>Capture photos of your face, eyes, lips and tongue. Claude AI Vision analyses visual signals and generates a comprehensive health report in under a minute.</p>
+          <div class="scanner-feature-grid">
+            <div class="scanner-feature">
+              <b data-bm>🔬 Claude AI Vision</b><b data-en>🔬 Claude AI Vision</b>
+              <span data-bm>Analisis mendalam foto wajah, mata, bibir &amp; lidah.</span>
+              <span data-en>Deep analysis of face, eyes, lips &amp; tongue photos.</span>
+            </div>
+            <div class="scanner-feature">
+              <b data-bm>📊 10+ Penunjuk</b><b data-en>📊 10+ Indicators</b>
+              <span data-bm>Kesan tanda diabetes, anemia, liver, jantung &amp; lain-lain.</span>
+              <span data-en>Detects signs of diabetes, anaemia, liver, heart &amp; more.</span>
+            </div>
+            <div class="scanner-feature">
+              <b data-bm>🔒 Privasi Terjaga</b><b data-en>🔒 Privacy Protected</b>
+              <span data-bm>Tiada data disimpan. Diproses selamat dalam peranti anda.</span>
+              <span data-en>No data stored. Processed securely on your device.</span>
+            </div>
+            <div class="scanner-feature">
+              <b data-bm>⚕️ TCM &amp; Moden</b><b data-en>⚕️ TCM &amp; Modern</b>
+              <span data-bm>Perspektif perubatan tradisional &amp; kontemporari.</span>
+              <span data-en>Traditional &amp; contemporary medical perspectives.</span>
+            </div>
+          </div>
+          <div style="margin-top:26px">
+            <div style="font-size:10.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-bottom:14px" data-bm>CARA PENGGUNAAN</div>
+            <div style="font-size:10.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-bottom:14px" data-en>HOW TO USE</div>
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <div style="display:flex;gap:12px;align-items:flex-start">
+                <span style="min-width:26px;height:26px;border-radius:50%;background:rgba(45,212,191,.15);border:1px solid rgba(45,212,191,.30);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;color:var(--teal-light);flex-shrink:0;margin-top:2px">1</span>
+                <div><span style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.55" data-bm>Isi profil anda — umur, jantina &amp; sebarang penyakit sedia ada</span><span style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.55" data-en>Fill your profile — age, gender &amp; any existing conditions</span></div>
+              </div>
+              <div style="display:flex;gap:12px;align-items:flex-start">
+                <span style="min-width:26px;height:26px;border-radius:50%;background:rgba(45,212,191,.15);border:1px solid rgba(45,212,191,.30);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;color:var(--teal-light);flex-shrink:0;margin-top:2px">2</span>
+                <div><span style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.55" data-bm>Ambil foto wajah, mata, bibir &amp; lidah menggunakan kamera</span><span style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.55" data-en>Capture face, eyes, lips &amp; tongue photos using your camera</span></div>
+              </div>
+              <div style="display:flex;gap:12px;align-items:flex-start">
+                <span style="min-width:26px;height:26px;border-radius:50%;background:rgba(45,212,191,.15);border:1px solid rgba(45,212,191,.30);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;color:var(--teal-light);flex-shrink:0;margin-top:2px">3</span>
+                <div><span style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.55" data-bm>Terima laporan klinikal dengan cadangan rawatan &amp; nasihat doktor</span><span style="font-size:13px;color:rgba(255,255,255,.72);line-height:1.55" data-en>Receive a clinical report with treatment recommendations &amp; doctor advice</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="scanner-disc" style="margin-top:22px">
+            <span style="font-size:20px;flex-shrink:0">⚕️</span>
+            <div><b data-bm>Nota klinikal:</b><b data-en>Clinical note:</b><span data-bm> Pengimbas ini untuk kesedaran awal wellness sahaja — bukan diagnosis perubatan. Untuk bacaan klinikal sebenar, buat temujanji dengan doktor kami.</span><span data-en> This scanner is for early wellness awareness only — not a medical diagnosis. For clinical readings, please book an appointment with our doctors.</span></div>
+          </div>
+          <a href="#appointment" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;margin-top:18px"><span data-bm>Buat Temujanji Doktor</span><span data-en>Book Doctor Appointment</span></a>
+        </div>
       </div>
-      <p style="text-align:center;font-size:11.5px;color:rgba(255,255,255,.32);margin-top:10px" data-bm>Scanner berjalan dalam persekitaran selamat. Imej tidak dihantar ke mana-mana pelayan luaran.</p>
-      <p style="text-align:center;font-size:11.5px;color:rgba(255,255,255,.32);margin-top:10px" data-en>Scanner runs in a secure environment. Images are not sent to any external server.</p>
+
+      <!-- RIGHT: Live Scanner iframe -->
+      <div>
+        <div style="border-radius:24px;overflow:hidden;border:1px solid rgba(45,212,191,.25);box-shadow:0 28px 80px rgba(0,0,0,.4);background:#06101e">
+          <iframe
+            src="https://face-health-scanner.pages.dev"
+            allow="camera; microphone"
+            allowfullscreen
+            style="width:100%;height:820px;border:none;display:block"
+            title="AI Face Health Scanner — Poliklinik Nazmir"
+            loading="lazy"
+          ></iframe>
+        </div>
+        <p style="text-align:center;font-size:11px;color:rgba(255,255,255,.30);margin-top:10px" data-bm>🔒 Imej tidak dihantar ke mana-mana pelayan luaran</p>
+        <p style="text-align:center;font-size:11px;color:rgba(255,255,255,.30);margin-top:10px" data-en>🔒 Images are not sent to any external server</p>
+      </div>
+
     </div>
 
     <div id="scannerUI" class="scanner-pro-wrap reveal" style="display:none">
