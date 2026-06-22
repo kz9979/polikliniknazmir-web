@@ -2930,6 +2930,10 @@ body.chatbot-active .nazmir-ai-backdrop {
   <button class="nav-drop-btn" type="button"><span data-bm>AI Assistant</span><span data-en>AI Assistant</span><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
   <div class="nav-drop-menu">
     <a href="#wellness-scanner"><span data-bm>AI Scanner</span><span data-en>AI Scanner</span></a>
+    <a href="https://face-health-scanner.pages.dev" target="_blank" rel="noopener" style="color:var(--teal-light)!important">
+      <span data-bm>🔬 Pengimbas Muka AI (Penuh)</span>
+      <span data-en>🔬 AI Face Scanner (Full)</span>
+    </a>
     <a href="#podcast"><span data-bm>Podcast</span><span data-en>Podcast</span></a>
     <a href="#faq"><span data-bm>Chatbot / FAQ</span><span data-en>Chatbot / FAQ</span></a>
   </div>
@@ -3886,6 +3890,31 @@ body.chatbot-active .nazmir-ai-backdrop {
       <p class="section-subtitle" style="margin:0 auto; color:rgba(255,255,255,.76)" data-bm>Demo saringan visual gaya MyMedix untuk memberi gambaran awal wellness secara pantas, privasi-terjaga dan tidak invasif.</p>
       <p class="section-subtitle" style="margin:0 auto; color:rgba(255,255,255,.76)" data-en>A fast, privacy-aware and non-invasive visual screening demo for an early wellness overview.</p>
     </div>
+
+    <div class="reveal" style="max-width:880px;margin:28px auto 0">
+      <a href="https://face-health-scanner.pages.dev" target="_blank" rel="noopener noreferrer" style="display:block;text-decoration:none">
+        <div style="background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.38);border-radius:24px;padding:24px 28px;display:flex;align-items:center;gap:20px;transition:all .3s ease" onmouseover="this.style.background='rgba(45,212,191,.20)';this.style.borderColor='rgba(45,212,191,.65)'" onmouseout="this.style.background='rgba(45,212,191,.12)';this.style.borderColor='rgba(45,212,191,.38)'">
+          <div style="width:62px;height:62px;border-radius:18px;background:linear-gradient(135deg,var(--teal-light),var(--gold-light));display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;box-shadow:0 12px 28px rgba(45,212,191,.25)">🔬</div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-light);margin-bottom:5px" data-bm>PENGIMBAS KESIHATAN MUKA AI — VERSI PENUH</div>
+            <div style="font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-light);margin-bottom:5px" data-en>AI FACE HEALTH SCANNER — FULL VERSION</div>
+            <div style="font-size:17px;font-weight:800;color:#fff;margin-bottom:5px;font-family:var(--font-display)" data-bm>Analisis Mendalam dengan Claude AI Vision</div>
+            <div style="font-size:17px;font-weight:800;color:#fff;margin-bottom:5px;font-family:var(--font-display)" data-en>In-Depth Analysis with Claude AI Vision</div>
+            <div style="font-size:13px;color:rgba(255,255,255,.65);line-height:1.5" data-bm>Ambil foto wajah, mata, bibir & lidah untuk laporan kesihatan terperinci. Dibangunkan khas untuk Poliklinik Nazmir.</div>
+            <div style="font-size:13px;color:rgba(255,255,255,.65);line-height:1.5" data-en>Capture face, eyes, lips & tongue photos for a detailed health report. Built exclusively for Poliklinik Nazmir.</div>
+          </div>
+          <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:8px">
+            <span style="display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);border-radius:50px;padding:11px 22px;font-size:14px;font-weight:800">
+              <span data-bm>Buka Sekarang ↗</span>
+              <span data-en>Open Now ↗</span>
+            </span>
+            <span style="font-size:10.5px;color:rgba(255,255,255,.4)" data-bm>Dibuka dalam tab baru</span>
+            <span style="font-size:10.5px;color:rgba(255,255,255,.4)" data-en>Opens in new tab</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
     <div id="scannerUI" class="scanner-pro-wrap reveal">
       <div class="scanner-device" aria-label="Wellness scanner camera">
         <div class="scanner-device-top">
